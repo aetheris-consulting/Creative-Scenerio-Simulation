@@ -1,0 +1,73 @@
+scenario_id: ""
+title: ""
+version: "0.1"
+status: "draft"
+
+purpose:
+  question: ""
+  primary_mode: "directed | open | recursive_review | reflective"
+  intended_learning: []
+
+epistemics:
+  class: "historically_modified | reality_grounded_continuation | fictional_exploration"
+  source_facts: []
+  assumptions: []
+  unknowns: []
+  prohibited_claims: []
+
+frame:
+  focal_entity: ""
+  perspective:
+    actor: ""
+    knowledge_available: []
+    blind_spots: []
+    authority: []
+  environment: ""
+  time_horizon: ""
+  time_step: ""
+  starting_state: {}
+  objectives: []
+  constraints: []
+  stakeholders: []
+  resources: []
+
+mechanisms_of_interest: []
+triggers: []
+branch_points: []
+stop_conditions: []
+
+run_log:
+  - turn: 1
+    state_before: {}
+    event_or_decision: ""
+    actor_response: ""
+    rationale: ""
+    new_signals: []
+    state_after: {}
+    branch_id: ""
+    statement_tags: []
+
+debrief:
+  scenario_events: []
+  candidate_mechanisms: []
+  transfer_hypotheses: []
+  analogy_limits: []
+  disconfirming_evidence: []
+  candidate_requirements: []
+  validation_plan: []
+  confidence: "low | medium | high"
+  confidence_basis: []
+  unresolved_variables: []
+
+review:
+  frame_integrity: 0
+  causal_coherence: 0
+  reality_grounding: 0
+  branch_quality: 0
+  mechanism_clarity: 0
+  transfer_discipline: 0
+  uncertainty_calibration: 0
+  practical_value: 0
+  human_control: 0
+
+
